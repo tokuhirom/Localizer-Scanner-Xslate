@@ -46,7 +46,7 @@
             "Class::Accessor::Lite" : "0.05",
             "Localizer::Dictionary" : "0",
             "Text::Xslate" : "0",
-            "perl" : "5.008005"
+            "perl" : "5.024"
          }
       },
       "test" : {
