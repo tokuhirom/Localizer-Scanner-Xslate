@@ -2,6 +2,8 @@ Revision history for Perl extension Localizer-Scanner-Xslate
 
 {{$NEXT}}
 
+    - Require Perl 5.24 or later (the current Perl toolchain minimum).
+
 0.05 2014-02-18T04:34:24Z
 
     - Fixed deps.

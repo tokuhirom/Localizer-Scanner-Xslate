@@ -1,4 +1,4 @@
-requires 'perl', '5.008001';
+requires 'perl', '5.024';
 requires 'Localizer::Dictionary';
 requires 'Text::Xslate';
 requires 'Class::Accessor::Lite', '0.05';
